@@ -1,0 +1,1 @@
+https://github.com/SuperManito/JD-FreeFuck.wiki.git
